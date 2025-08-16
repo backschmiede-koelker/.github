@@ -12,7 +12,7 @@ und weitere digitale Projekte, die das Handwerk ins Web bringen.
 
 📦 Hier findest du unsere wichtigsten Repos:
 
-- `website` → Haupt-Repository der Seite [backschmiede-koelker.de](https://backschmiede-koelker.de) 
+- `website` → [`Haupt-Repository von backschmiede-koelker.de`](https://github.com/Backschmiede-Koelker/backschmiede-koelker.de)
 
 ---
 
